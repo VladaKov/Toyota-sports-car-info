@@ -1,0 +1,136 @@
+:root{
+    --background-color:#E8E8E7;
+    --text-main-color:#000000;
+    --text-accent-color:#34060F;
+    --accent-color:#3A0E17;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('./fonts/Inter-Bold.otf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('./fonts/Inter-Regular.otf') format('opentype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('./fonts/Inter-Light.otf') format('opentype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: var(--background-color);
+}
+
+/******************* Блок 1 *******************/
+
+.bloc-1 {
+    margin: 20px 0 0 0 ;
+}
+
+.img-toyota-preview{
+    max-width: 100vw;
+}
+
+/******************* Блок 2 *******************/
+
+.bloc-2{
+    margin: 60px;
+    position: relative;
+}
+
+.slogan {
+    color: var(--text-main-color);
+    font-family: 'Inter';
+    font-weight: 500;
+    font-size: 95px;
+    line-height: 100px;
+    letter-spacing: -8px;
+    max-width: 1220px;
+    text-align: left;
+    margin-left: auto;
+}
+
+.slogan-min {
+    color: var(--text-accent-color);
+    font-family: 'Inter';
+    font-weight: 200;
+    font-size: 20px;
+    text-align: right;
+    max-width: 700px;
+    text-align: left;
+    margin-left: 360px;
+}
+
+.star {
+    position: absolute;
+    top: 0%;
+    transform: translateY(-50%);
+    width: 25px;
+    height: 25px;
+}
+
+.star-left {
+    left: 0px;
+}
+
+.star-right {
+    right: 0px;
+}
+
+/******************* Блок 3 *******************/
+
+.bloc-3 {
+    background-color: var(--accent-color);
+    height: 1050px;
+    margin: 200px 0 0 0;
+}
+
+.slogan-2 {
+    color: var(--background-color);
+    font-family: 'Inter';
+    font-weight: 700;
+    font-size: 35px;
+    line-height: 35px;
+    letter-spacing: -2px;
+}
+.slogan-2-min {
+    color: var(--background-color);
+    font-family: 'Inter';
+    font-weight: 300;
+    font-size: 30px;
+    line-height: 30px;
+    letter-spacing: -2px;
+    max-width: 750px;
+}
+
+.slogan-min-2 {
+    color: var(--text-main-color);
+    font-family: 'Inter';
+    font-weight: 200;
+    font-size: 20px;
+    text-align: right;
+}
+
+/******************* Блок 4 *******************/
+
+.img-info-1{
+    max-width: 100vw;
+}
+.img-info-2{
+    max-width: 100vw;
+}
