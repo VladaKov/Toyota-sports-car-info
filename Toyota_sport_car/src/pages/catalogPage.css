@@ -1,0 +1,114 @@
+.catalog p a { text-decoration: underline; }
+
+.catalog {
+    padding: max(110px, 10vw) 3.125vw 0;
+    font-size: clamp(20px, 2vw, 38px);
+    letter-spacing: -.06em;
+}
+
+.catalog h1 {
+    font-size: max(44px, 5vw);
+    font-weight: 500;
+    letter-spacing: -.1em;
+    margin: 0 0 3vw 8.5%;
+}
+
+.car-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5.25vw;
+}
+
+@media (max-width: 720px) {
+    .catalog h1 { margin-left: 2%; }
+    .car-grid { grid-template-columns: 1fr; gap: 32px; }
+}
+
+.year-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    margin: 24px 0 max(28px, 3vw);
+    font-size: clamp(17px, 1.35vw, 26px);
+    letter-spacing: -.045em;
+}
+
+.year-filter label { margin-right: .4em; }
+
+.year-filter select,
+.year-filter button {
+    appearance: none;
+    min-width: 6.8em;
+    min-height: 30px;
+    padding: .48em .9em;
+    border: 1.5px solid var(--text-main-color);
+    border-radius: 0;
+    background: transparent;
+    color: var(--text-main-color);
+    font: inherit;
+    letter-spacing: inherit;
+    text-align: center;
+    text-align-last: center;
+    cursor: pointer;
+}
+
+.year-filter select:hover,
+.year-filter button:hover {
+    color: var(--text-accent-color);
+    border-color: var(--text-accent-color);
+    background-color: #ffffff60;
+}
+
+.catalog :focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 3px;
+}
+
+.year-filter option {
+    font: inherit;
+    letter-spacing: inherit;
+    color: var(--text-accent-color);
+    background: var(--background-color);
+}
+
+@supports (appearance: base-select) {
+    .year-filter select,
+    .year-filter select::picker(select) {
+        appearance: base-select;
+    }
+
+    .year-filter select { justify-content: center; }
+    .year-filter select::picker-icon { display: none; }
+
+    .year-filter select::picker(select) {
+        margin-block: 4px;
+        max-height: min(40dvh, 360px);
+        border: 1.5px solid var(--text-main-color);
+        border-radius: 0;
+        background: var(--background-color);
+        font: inherit;
+        scrollbar-color: var(--accent-color) var(--background-color);
+        overscroll-behavior: contain;
+    }
+
+    .year-filter option {
+        justify-content: center;
+        padding: .55em;
+        cursor: pointer;
+    }
+
+    .year-filter option::checkmark { display: none; }
+    .year-filter option:hover { background: white; }
+    .year-filter option:checked,
+    .year-filter option:focus-visible {
+        color: var(--background-color);
+        background: var(--accent-color);
+        outline-offset: -3px;
+    }
+}
+
+@media (max-width: 520px) {
+    .year-filter { gap: 8px; }
+    .year-filter label { flex-basis: 100%; }
+}

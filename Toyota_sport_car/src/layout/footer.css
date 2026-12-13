@@ -1,71 +1,45 @@
-.container-footer{
-    margin-top: 150px;
+.site-footer {
+    margin: 12vw 3.125vw 1.2vw;
+    font-size: clamp(18px, 1.56vw, 30px);
+    letter-spacing: -.08em;
 }
 
-.bloc-1-footer{
+.footer-brand {
     display: flex;
-    justify-content: space-between;
+    gap: .7em;
     align-items: center;
-    margin: 0 60px 0 60px;
-}
-
-.bloc-1-footer h2{
-    font-size: 30px;
     font-weight: 700;
-    color: #000000;
-    font-family: 'Inter';
-    letter-spacing: -3px;
 }
 
-.star-and-text{
-    display: flex;
-    justify-content: space-between;
-    gap: 20px;
+.footer-brand img { width: .84em; }
+.footer-brand img:last-child { margin-left: auto; }
+
+.footer-columns {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: 5vw 0 2vw 49.5%;
 }
 
-
-.bloc-2-footer{
-    display: flex;
-    justify-content: space-around;
-    margin-top: 50px;
-    margin-left: 950px;
-    margin-right: 200px;
-    gap: 200px;
+.footer-columns h2 {
+    font: inherit;
+    margin-bottom: .7em;
 }
 
-.bloc-2-footer h3{
-    font-size: 30px;
-    font-weight: 500;
-    color: #000000;
-    font-family: 'Inter';
-    letter-spacing: -3px;
+.footer-columns a, .footer-columns p, .site-footer small {
+    display: block;
+    font-size: max(14px, .67em);
+    letter-spacing: -.075em;
+    margin-top: .65em;
 }
 
-.bloc-2-footer p{
-    font-size: 20px;
-    font-weight: 500;
-    color: #000000;
-    font-family: 'Inter';
-    letter-spacing: -2px;
+.site-footer small {
+    color: var(--text-accent-color);
+    margin-top: 4vw;
 }
 
-.bloc-3-footer{
-    margin-top: 50px;
-    margin-left: 60px;
-}
-.bloc-3-footer h3{
-    font-size: 30px;
-    font-weight: 500;
-    color: #000000;
-    font-family: 'Inter';
-    letter-spacing: -3px;
+@media (max-width: 900px) {
+    .footer-columns { margin: 40px 0; grid-template-columns: 2fr 3fr; }
+    .site-footer { margin-bottom: 24px; }
 }
 
-.bloc-3-footer p{
-    font-size: 20px;
-    font-weight: 500;
-    color: #34060F;
-    font-family: 'Inter';
-    letter-spacing: -2px;
-    margin-top: 20px;
-}
+.footer-columns { overflow-wrap: anywhere; }

@@ -1,3 +1,35 @@
+:root {
+    --background-color: #E8E8E7;
+    --text-main-color: #000000;
+    --text-accent-color: #34060F;
+    --accent-color: #3A0E17;
+}
+
+section[id] {
+    scroll-margin-top: 100px;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('./fonts/Inter-Bold.otf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('./fonts/Inter-Regular.otf') format('opentype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('./fonts/Inter-Light.otf') format('opentype');
+    font-weight: 300;
+    font-style: normal;
+}
+
 * {
   margin: 0;
   padding: 0;

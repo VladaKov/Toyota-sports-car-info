@@ -1,0 +1,42 @@
+.car-card {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.car-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1376 / 768;
+}
+
+.car-card h2 {
+    position: absolute;
+    top: 0;
+    left: .25%;
+    font-size: 2.92vw;
+    font-weight: 500;
+    letter-spacing: -.09em;
+}
+
+.car-card:hover h2 { text-decoration: underline; text-decoration-thickness: 1px; }
+.car-meta {
+    position: absolute;
+    bottom: 0;
+    left: 1%;
+    display: flex;
+    gap: 2em;
+    font-size: 2.08vw;
+    letter-spacing: -.08em;
+}
+
+@media (max-width: 720px) {
+    .car-card h2 { font-size: 6vw; }
+    .car-meta { font-size: 4.6vw; }
+}
+.car-card { overflow-wrap: anywhere; }
+.car-card:not(:has(img)) {
+    background: url('../assets/star.svg') center / 10% no-repeat, linear-gradient(130deg, #fff, #ddd);
+    aspect-ratio: 1376 / 768;
+}

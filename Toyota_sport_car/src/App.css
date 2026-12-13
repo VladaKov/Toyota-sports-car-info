@@ -1,0 +1,17 @@
+body {
+    font: 500 1rem/1.2 Inter, sans-serif;
+    color: #000;
+}
+
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; }
+button {
+    background: var(--text-accent-color);
+    color: white;
+    padding: .8em 1.4em;
+    border: none;
+    border-radius: 2em;
+    cursor: pointer;
+    font: 500 clamp(15px, 1vw, 20px) Inter, sans-serif;
+    letter-spacing: -.04em;
+}

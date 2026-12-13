@@ -1,16 +1,22 @@
 import './App.css'
+import { Routes, Route } from 'react-router-dom'
+import Layout from './layout/Layout'
 import HomePage from './pages/homePage'
-import Header from './layout/Header'
-import Footer from './layout/footer'
+import CatalogPage from './pages/catalogPage'
+import InfoCarPage from './pages/infoCarPage'
+import NotFoundPage from './pages/notFoundPage'
 
 function App() {
-    return(
-        <>
-            <Header />
-            <HomePage />
-            <Footer />
-        </>
+    return (
+        <Routes>
+            <Route path="/" element={<Layout />}>
+                <Route index element={<HomePage />} />
+                <Route path="catalog" element={<CatalogPage />} />
+                <Route path="catalog/:carId" element={<InfoCarPage />} />
+                <Route path="*" element={<NotFoundPage />} />
+            </Route>
+        </Routes>
     )
 }
 
-export default App;
+export default App
