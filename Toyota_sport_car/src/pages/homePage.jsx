@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import './homePage.css'
-import toyotaPreview from '../assets/Toyota_preview.png'
+import HomeBanner from '../components/homeBanner'
 import starIcon from '../assets/star.svg'
 import oldCar from '../assets/Old_car.png'
 import toyotaGrGt from '../assets/Toyota_GR_GT.png'
@@ -30,19 +30,6 @@ function renderPrinciple(item) {
             <h2 className="slogan-2">{item.title}</h2>
             <p className="slogan-2-min">{item.text}</p>
         </article>
-    )
-}
-
-// Показываем главное изображение на всю ширину страницы.
-function HomeBanner() {
-    return (
-        <section className="bloc-1">
-            <img
-                src={toyotaPreview}
-                alt="Спортивный автомобиль Toyota"
-                width="2752" height="1536" className="img-toyota-preview"
-            />
-        </section>
     )
 }
 
@@ -82,7 +69,9 @@ function HistorySection() {
                 <p className="info-text-1">
                     Первый гоночный автомобиль Toyota. Собран основателем компании Киитиро Тойодой всего через шесть лет после войны — на шасси грузовика Toyopet SB, с мотором в 27 л.с.
                 </p>
-                <img src={oldCar} alt="Toyopet Racer 1951 года" className="img-info-1" />
+                <div className="history-photo">
+                    <img src={oldCar} alt="Toyopet Racer 1951 года" className="img-info-1" />
+                </div>
                 <p className="info-text-min-1">
                     Он не выиграл ни одной гонки, но именно с него началась философия Toyota: побеждать нужно не ради победы, а ради того, чтобы делать машины лучше.
                 </p>
