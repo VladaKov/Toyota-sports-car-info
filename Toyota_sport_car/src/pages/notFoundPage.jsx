@@ -1,10 +1,11 @@
-import { Link } from 'react-router-dom'
+import './notFoundPage.css'
+import errorImage from '../assets/404.png'
 
+// Для неизвестного адреса или модели показываем только изображение ошибки.
 export default function NotFoundPage() {
     return (
-        <main className="catalog">
-            <h1>Страница не найдена</h1>
-            <p><Link to="/catalog">Перейти в каталог</Link></p>
+        <main className="not-found">
+            <img src={errorImage} alt="404 — Страница не найдена" />
         </main>
     )
 }

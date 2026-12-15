@@ -4,7 +4,12 @@ import { BrowserRouter } from 'react-router-dom'
 import './index.css'
 import App from './App.jsx'
 
-createRoot(document.getElementById('root')).render(
+// Находим контейнер из index.html и подключаем к нему React.
+const container = document.getElementById('root')
+const root = createRoot(container)
+
+// BrowserRouter даёт приложению доступ к адресу и истории переходов.
+root.render(
   <StrictMode>
     <BrowserRouter>
       <App />

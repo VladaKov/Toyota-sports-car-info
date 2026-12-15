@@ -1,4 +1,5 @@
-/* Первый экран */
+/******************* Блок 1. Главное изображение *******************/
+
 .bloc-1 {
     padding-top: max(45px, 2.34vw);
 }
@@ -12,7 +13,8 @@
     height: auto;
 }
 
-/* О нас */
+/******************* Блок 2. О нас *******************/
+
 .bloc-2 {
     position: relative;
     margin-inline: 3.125%;
@@ -24,16 +26,16 @@
     color: var(--text-main-color);
     font-size: 4.95vw;
     font-weight: 500;
-    line-height: .95;
-    letter-spacing: -.084em;
+    line-height: 0.95;
+    letter-spacing: -0.084em;
 }
 
 .slogan-min {
     color: var(--text-accent-color);
     font-size: max(16px, 1.042vw);
-    letter-spacing: -.055em;
+    letter-spacing: -0.055em;
     max-width: 36.5vw;
-    margin: 1vw 0 0 .25vw;
+    margin: 1vw 0 0 0.25vw;
 }
 
 .star {
@@ -42,12 +44,18 @@
     width: max(18px, 1.3vw);
 }
 
-.star-left { left: 0; }
-.star-right { right: 0; }
+.star-left {
+    left: 0;
+}
 
-/* Философия */
+.star-right {
+    right: 0;
+}
+
+/******************* Блок 3. Философия *******************/
+
 .bloc-3 {
-    background: var(--accent-color);
+    background-color: var(--accent-color);
     color: var(--background-color);
     margin-top: 10.65vw;
     padding: 8.33vw 11.2vw 6vw;
@@ -60,7 +68,9 @@
     gap: 5.2vw;
 }
 
-.bloc-slogan-min { max-width: 39vw; }
+.bloc-slogan-min {
+    max-width: 39vw;
+}
 
 .bloc-slogan-min-two {
     margin-left: auto;
@@ -70,48 +80,59 @@
 .slogan-2 {
     font-size: max(21px, 1.823vw);
     line-height: 1.1;
-    letter-spacing: -.07em;
+    letter-spacing: -0.07em;
 }
 
 .slogan-2-min {
-    margin-top: .55vw;
+    margin-top: 0.55vw;
     font-size: max(18px, 1.5625vw);
     font-weight: 300;
     line-height: 1.2;
-    letter-spacing: -.045em;
+    letter-spacing: -0.045em;
 }
 
-/* История */
-.bloc-4 { padding-top: 13.9vw; }
+/******************* Блок 4. История бренда *******************/
+
+.bloc-4 {
+    padding-top: 13.9vw;
+}
 
 .info-name {
     font-size: 2.865vw;
-    letter-spacing: -.075em;
-    margin-bottom: .35vw;
+    letter-spacing: -0.075em;
+    margin-bottom: 0.35vw;
 }
 
-.info-name.one { margin-left: 49.5%; }
+.info-name.one {
+    margin-left: 49.5%;
+}
 
 .info-text-1 {
     position: relative;
     color: var(--text-accent-color);
     font-size: 3.646vw;
     line-height: 1;
-    letter-spacing: -.086em;
+    letter-spacing: -0.086em;
     margin-left: 10%;
     max-width: 62%;
 }
 
-.img-info-1 { margin-top: -3.8vw; }
+.img-info-1 {
+    margin-top: -3.8vw;
+}
 
 .info-text-min-1 {
     font-size: max(16px, 1.56vw);
-    letter-spacing: -.065em;
+    letter-spacing: -0.065em;
     margin-left: 33.85%;
     max-width: 61%;
 }
 
-.info-2 { margin-top: 12.5vw; }
+/******************* Toyota GR GT *******************/
+
+.info-2 {
+    margin-top: 12.5vw;
+}
 
 .info-name.two,
 .info-text-2 {
@@ -123,48 +144,168 @@
     color: var(--accent-color);
     font-size: max(22px, 2.344vw);
     font-weight: 300;
-    letter-spacing: -.065em;
+    letter-spacing: -0.065em;
     margin-left: 34.8%;
     max-width: 54%;
 }
 
-.Container + .site-footer { margin-top: 25vw; }
-
-@media (max-width: 1100px) {
-    .bloc-1 { padding-top: 64px; }
-    .slogan-min { max-width: 52vw; }
-    .bloc-3 { padding-inline: 8vw; }
-    .bloc-slogan article { max-width: 52vw; }
-    .info-name { font-size: max(23px, 2.865vw); }
+.Container + .site-footer {
+    margin-top: 25vw;
 }
 
+/******************* Адаптация до 1100 px *******************/
+
+@media (max-width: 1100px) {
+    .bloc-1 {
+        padding-top: 64px;
+    }
+
+    .slogan-min {
+        max-width: 52vw;
+        margin-top: 16px;
+        line-height: 1.4;
+        letter-spacing: -0.035em;
+    }
+
+    .bloc-2 {
+        padding-left: 22%;
+    }
+
+    .slogan {
+        max-width: 94%;
+        font-size: 5.3vw;
+        line-height: 1.03;
+    }
+
+    .bloc-3 {
+        padding-inline: 8vw;
+    }
+
+    .bloc-slogan article {
+        max-width: 52vw;
+    }
+
+    .info-name {
+        font-size: max(23px, 2.865vw);
+    }
+
+    .info-text-min-1,
+    .info-text-min-2 {
+        line-height: 1.35;
+        letter-spacing: -0.04em;
+    }
+
+    .Container + .site-footer {
+        margin-top: 12vw;
+    }
+}
+
+/******************* Адаптация до 720 px *******************/
+
 @media (max-width: 720px) {
-    .bloc-1 { padding-top: 72px; }
-    .bloc-2 { padding: 40px 0 0; margin: 12px 5% 0; }
-    .star { top: 0; }
-    .slogan, .info-text-2, .info-text-1 {
+    .bloc-1 {
+        padding-top: 72px;
+    }
+
+    .bloc-2 {
+        padding: 40px 0 0;
+        margin: 12px 5% 0;
+    }
+
+    .star {
+        top: 0;
+    }
+
+    .slogan,
+    .info-text-2,
+    .info-text-1 {
+        max-width: none;
         font-size: clamp(29px, 7.3vw, 48px);
         line-height: 1.03;
-        letter-spacing: -.065em;
+        letter-spacing: -0.065em;
     }
-    .slogan-min, .info-text-min-1, .info-text-min-2 {
+
+    .slogan-min,
+    .info-text-min-1,
+    .info-text-min-2 {
         margin-top: 16px;
         max-width: none;
         line-height: 1.35;
-        letter-spacing: -.035em;
+        letter-spacing: -0.035em;
     }
-    .bloc-3 { margin-top: 60px; padding: 56px 5%; }
-    .bloc-slogan { gap: 44px; }
-    .bloc-slogan article { max-width: 95%; }
-    .slogan-2-min { margin-top: 10px; line-height: 1.3; }
-    .bloc-4 { padding-top: 64px; }
-    .info-name.one, .info-name.two, .info-text-1, .info-text-2,
-    .info-text-min-1, .info-text-min-2 {
+
+    .bloc-3 {
+        margin-top: 60px;
+        padding: 56px 5%;
+    }
+
+    .bloc-slogan {
+        gap: 44px;
+    }
+
+    .bloc-slogan article {
+        max-width: 95%;
+    }
+
+    .slogan-2-min {
+        margin-top: 10px;
+        line-height: 1.3;
+    }
+
+    .bloc-4 {
+        padding-top: 64px;
+    }
+
+    .info-name.one,
+    .info-name.two,
+    .info-text-1,
+    .info-text-2,
+    .info-text-min-1,
+    .info-text-min-2 {
         margin-inline: 5%;
         max-width: none;
     }
-    .info-name { margin-bottom: 12px; }
-    .img-info-1, .info-2 a { margin-top: 20px; }
-    .info-2 { margin-top: 72px; }
-    .Container + .site-footer { margin-top: 72px; }
+
+    .info-name {
+        margin-bottom: 12px;
+    }
+
+    .img-info-1,
+    .info-2 a {
+        margin-top: 20px;
+    }
+
+    .info-2 {
+        margin-top: 72px;
+    }
+
+    .Container + .site-footer {
+        margin-top: 72px;
+    }
+}
+
+/******************* Небольшие телефоны *******************/
+
+@media (max-width: 360px) {
+    .slogan,
+    .info-text-1,
+    .info-text-2 {
+        font-size: 8.5vw;
+    }
+
+    .bloc-slogan article {
+        max-width: 100%;
+    }
+
+    .info-text-min-2 {
+        font-size: 19px;
+    }
+}
+
+/******************* Горизонтальное положение телефона *******************/
+
+@media (max-height: 480px) {
+    .bloc-1 {
+        padding-top: 52px;
+    }
 }

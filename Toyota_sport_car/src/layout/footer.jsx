@@ -2,6 +2,13 @@ import { Link } from 'react-router-dom'
 import star from '../assets/star.svg'
 import './footer.css'
 
+// В списке моделей убираем повторяющееся название марки.
+function renderModelLink(car) {
+    const shortName = car.name.replace('Toyota ', '')
+    return <Link key={car.id} to={car.path}>{shortName}</Link>
+}
+
+// Подвал получает модели из Layout и показывает их рядом с контактами.
 export default function Footer({ models }) {
     return (
         <footer className="site-footer">
@@ -13,18 +20,15 @@ export default function Footer({ models }) {
             <div className="footer-columns">
                 <nav aria-label="Модели">
                     <h2>Модели</h2>
-                    {models.map(car => (
-                        <Link key={car.id} to={car.path}>{car.name.replace('Toyota ', '')}</Link>
-                    ))}
+                    {models.map(renderModelLink)}
                 </nav>
                 <div>
                     <h2>Контакты</h2>
-                    <a href="mailto:info@toyota-demo.com">info@toyota-demo.com</a>
-                    <a href="tel:+70000000000">+7 (000) 000-00-00</a>
+                    <p>info@toyota-demo.com</p>
+                    <p>+7 (000) 000-00-00</p>
                     <p>Амстердам, Нидерланды</p>
                 </div>
             </div>
-            <p>Соцсети: <a href="https://www.instagram.com/toyotagazooracing/">[Instagram]</a> <a href="https://www.youtube.com/@TOYOTAGAZOORACING">[YouTube]</a></p>
             <small>© 2026 Toyota. Учебный проект. Все права на бренд принадлежат Toyota Motor Corporation.</small>
         </footer>
     )

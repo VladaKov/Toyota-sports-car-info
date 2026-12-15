@@ -6,6 +6,8 @@ import CatalogPage from './pages/catalogPage'
 import InfoCarPage from './pages/infoCarPage'
 import NotFoundPage from './pages/notFoundPage'
 
+// Здесь адреса связаны со страницами. :carId обозначает переменную часть адреса.
+// Маршрут * показывает 404 за пределами Layout, поэтому у него нет шапки и подвала.
 function App() {
     return (
         <Routes>
@@ -13,8 +15,8 @@ function App() {
                 <Route index element={<HomePage />} />
                 <Route path="catalog" element={<CatalogPage />} />
                 <Route path="catalog/:carId" element={<InfoCarPage />} />
-                <Route path="*" element={<NotFoundPage />} />
             </Route>
+            <Route path="*" element={<NotFoundPage />} />
         </Routes>
     )
 }

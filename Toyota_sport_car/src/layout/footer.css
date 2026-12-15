@@ -1,35 +1,47 @@
+/******************* Подвал сайта *******************/
+
 .site-footer {
     margin: 12vw 3.125vw 1.2vw;
     font-size: clamp(18px, 1.56vw, 30px);
-    letter-spacing: -.08em;
+    letter-spacing: -0.08em;
 }
 
 .footer-brand {
     display: flex;
-    gap: .7em;
+    gap: 0.7em;
     align-items: center;
     font-weight: 700;
 }
 
-.footer-brand img { width: .84em; }
-.footer-brand img:last-child { margin-left: auto; }
+.footer-brand img {
+    width: 0.84em;
+}
+
+.footer-brand img:last-child {
+    margin-left: auto;
+}
+
+/******************* Модели и контакты *******************/
 
 .footer-columns {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     margin: 5vw 0 2vw 49.5%;
+    overflow-wrap: anywhere;
 }
 
 .footer-columns h2 {
     font: inherit;
-    margin-bottom: .7em;
+    margin-bottom: 0.7em;
 }
 
-.footer-columns a, .footer-columns p, .site-footer small {
+.footer-columns a,
+.footer-columns p,
+.site-footer small {
     display: block;
-    font-size: max(14px, .67em);
-    letter-spacing: -.075em;
-    margin-top: .65em;
+    font-size: max(14px, 0.67em);
+    letter-spacing: -0.075em;
+    margin-top: 0.65em;
 }
 
 .site-footer small {
@@ -37,9 +49,58 @@
     margin-top: 4vw;
 }
 
+/******************* Адаптация до 900 px *******************/
+
 @media (max-width: 900px) {
-    .footer-columns { margin: 40px 0; grid-template-columns: 2fr 3fr; }
-    .site-footer { margin-bottom: 24px; }
+    .footer-columns {
+        margin: 40px 0;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .site-footer {
+        margin-bottom: 24px;
+        letter-spacing: -0.055em;
+    }
+
+    .footer-columns a,
+    .footer-columns p,
+    .site-footer small {
+        font-size: 15px;
+        letter-spacing: -0.035em;
+        line-height: 1.35;
+    }
+
+    .footer-columns a {
+        display: flex;
+        align-items: center;
+        width: fit-content;
+        min-height: 40px;
+        margin-top: 0;
+    }
 }
 
-.footer-columns { overflow-wrap: anywhere; }
+/******************* Телефоны *******************/
+
+@media (max-width: 720px) {
+    .site-footer {
+        margin-inline: 5%;
+    }
+
+    .site-footer small {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 420px) {
+    .footer-columns {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        margin: 32px 0;
+    }
+
+    .footer-brand {
+        gap: 8px;
+        font-size: 16px;
+    }
+}

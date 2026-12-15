@@ -1,8 +1,11 @@
+/******************* Фотография и название машины *******************/
+
 .car-hero {
     position: relative;
     display: block;
     overflow: hidden;
     border-radius: 10px;
+    overflow-wrap: anywhere;
 }
 
 .car-hero img {
@@ -13,41 +16,56 @@
 
 .car-hero h1 {
     position: absolute;
-    top: 0;
-    left: .25%;
+    top: 18.8%;
+    left: 10.4%;
     font-size: 2.92vw;
     font-weight: 500;
-    letter-spacing: -.09em;
+    letter-spacing: -0.09em;
 }
 
-.car-hero h1 { top: 18.8%; left: 10.4%; }
+/******************* Описание машины *******************/
 
 .car-story {
     width: 80%;
     margin: 2.65vw auto 2.3vw;
     font-size: clamp(18px, 1.82vw, 42px);
-    letter-spacing: -.068em;
+    letter-spacing: -0.068em;
+    overflow-wrap: anywhere;
 }
 
-.car-story section + section { margin-top: 3.9vw; }
+.car-story section + section {
+    margin-top: 3.9vw;
+}
+
 .car-story h2 {
     color: var(--text-accent-color);
     font-size: 2em;
     font-weight: 500;
-    letter-spacing: -.09em;
-    margin-bottom: .12em;
+    letter-spacing: -0.09em;
+    margin-bottom: 0.12em;
 }
 
-.car-story p { text-indent: 1.35em; }
-.car-story ul { margin-left: 10%; list-style: none; }
+.car-story p {
+    text-indent: 1.35em;
+}
+
+/******************* Достижения в спорте *******************/
+
+.car-story ul {
+    margin-left: 10%;
+    list-style: none;
+}
+
 .car-story li::before {
     content: '';
     display: inline-block;
     background: url('../assets/star.svg') center / contain no-repeat;
-    width: .6em;
-    height: .6em;
-    margin-inline: .35em;
+    width: 0.6em;
+    height: 0.6em;
+    margin-inline: 0.35em;
 }
+
+/******************* Конец статьи *******************/
 
 .story-end {
     margin-top: 5.8vw;
@@ -56,19 +74,96 @@
     justify-content: space-between;
 }
 
-.story-end img { width: max(24px, 2.6vw); }
-
-@media (max-width: 720px) {
-    .car-hero { margin-top: 78px; }
-    .car-hero h1 { top: 4%; left: 4%; font-size: 5vw; }
-    .car-story { width: 90%; margin-block: 28px; letter-spacing: -.04em; line-height: 1.4; }
-    .car-story section + section { margin-top: 32px; }
-    .car-story h2 { font-size: 1.65em; }
-    .car-story ul { margin-left: 3%; }
+.story-end img {
+    width: max(24px, 2.6vw);
 }
-.car-hero, .car-story { overflow-wrap: anywhere; }
+
+/******************* Машина без фотографии *******************/
+
 .car-hero:not(:has(img)) {
     background: url('../assets/star.svg') center / 10% no-repeat, linear-gradient(130deg, #fff, #ddd);
     aspect-ratio: 1376 / 768;
 }
-.car-hero:not(:has(img)) h1 { top: 10%; max-width: 82%; }
+
+.car-hero:not(:has(img)) h1 {
+    top: 10%;
+    max-width: 82%;
+}
+
+/******************* Широкие экраны *******************/
+
+@media (min-width: 2200px) {
+    .car-story {
+        max-width: 1800px;
+    }
+}
+
+/******************* Планшеты *******************/
+
+@media (max-width: 1100px) {
+    .car-story {
+        width: 86%;
+        line-height: 1.4;
+        letter-spacing: -0.04em;
+    }
+
+    .car-story ul {
+        margin-left: 5%;
+    }
+
+    .car-story h2 {
+        letter-spacing: -0.065em;
+        line-height: 1.15;
+        margin-bottom: 12px;
+    }
+
+    .car-story p + p,
+    .car-story li + li {
+        margin-top: 8px;
+    }
+}
+
+/******************* Адаптация до 720 px *******************/
+
+@media (max-width: 720px) {
+    .car-hero {
+        margin-top: 78px;
+    }
+
+    .car-hero h1 {
+        top: 4%;
+        left: 4%;
+        font-size: clamp(16px, 5vw, 30px);
+        max-width: 92%;
+        letter-spacing: -0.06em;
+    }
+
+    .car-story {
+        width: 90%;
+        margin-block: 28px;
+    }
+
+    .car-story section + section {
+        margin-top: 32px;
+    }
+
+    .car-story h2 {
+        font-size: 1.65em;
+    }
+
+    .car-story ul {
+        margin-left: 3%;
+    }
+}
+
+/******************* Небольшие телефоны *******************/
+
+@media (max-width: 360px) {
+    .car-story {
+        font-size: 16px;
+    }
+
+    .car-story p {
+        text-indent: 1em;
+    }
+}

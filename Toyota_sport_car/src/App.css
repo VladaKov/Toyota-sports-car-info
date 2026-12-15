@@ -1,17 +1,36 @@
+/******************* Основной текст *******************/
+
 body {
-    font: 500 1rem/1.2 Inter, sans-serif;
-    color: #000;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1.2;
+    color: var(--text-main-color);
 }
 
-a { color: inherit; text-decoration: none; }
-a:hover { text-decoration: underline; }
+/******************* Ссылки *******************/
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/******************* Кнопки *******************/
+
 button {
-    background: var(--text-accent-color);
+    background-color: var(--text-accent-color);
     color: white;
-    padding: .8em 1.4em;
+    padding: 0.8em 1.4em;
     border: none;
     border-radius: 2em;
     cursor: pointer;
-    font: 500 clamp(15px, 1vw, 20px) Inter, sans-serif;
-    letter-spacing: -.04em;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: clamp(15px, 1vw, 20px);
+    line-height: normal;
+    letter-spacing: -0.04em;
 }

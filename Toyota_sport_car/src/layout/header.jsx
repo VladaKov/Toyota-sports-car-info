@@ -1,6 +1,7 @@
 import { Link, NavLink } from 'react-router-dom'
 import './header.css'
 
+// Link открывает страницу или раздел, а NavLink также отмечает активный пункт меню.
 export default function Header() {
     return (
         <header className="site-header">

@@ -1,0 +1,8 @@
+/******************* Страница 404 *******************/
+
+.not-found img {
+    display: block;
+    width: 100%;
+    height: 100dvh;
+    object-fit: contain;
+}

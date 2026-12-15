@@ -5,9 +5,7 @@
     --accent-color: #3A0E17;
 }
 
-section[id] {
-    scroll-margin-top: 100px;
-}
+/******************* Шрифты *******************/
 
 @font-face {
     font-family: 'Inter';
@@ -30,12 +28,20 @@ section[id] {
     font-style: normal;
 }
 
+/******************* Общие настройки *******************/
+
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-  background-color: #E8E8E7
+body {
+    background-color: var(--background-color);
+}
+
+/******************* Отступ при переходе к разделу *******************/
+
+section[id] {
+    scroll-margin-top: 100px;
 }
